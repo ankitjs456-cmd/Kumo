@@ -6,7 +6,7 @@ I worked with Claude the whole way. I said what I wanted, looked at what came ba
 
 ## 1. Start with an idea
 
-I found a guide by Aevy TV on turning a pet into a desktop buddy. I had no pet photos to use, so I needed a character made from scratch. I asked for a cute fox with lots of tails.
+I found a guide by Aevy TV on turning a pet into a desktop buddy. My first picture looked too much like a character that already exists, so I dropped it and went for something original: a cute fox with lots of tails.
 
 ## 2. Get the look right first
 
